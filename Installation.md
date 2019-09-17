@@ -1,6 +1,6 @@
 In this section overview of different installation stages were written
 
-Hardware installation
+[Hardware installation](https://github.com/serik1987/vis-brain/wiki/Hardware-installation)
 
 Installation of the operating system
 
