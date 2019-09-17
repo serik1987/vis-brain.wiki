@@ -4,3 +4,5 @@ Hardware installation stages are the following:
 1. Connect the power plugs to all servers.
 2. Connect all servers and the switch by the Ethernet cables. This is not important which Eithernet port of your primary server you connect your Eithernet cable to.
 3. Connect another free Eithernet port of your primary server to the Institution network.
+
+[Content](https://github.com/serik1987/vis-brain/wiki/Installation)
