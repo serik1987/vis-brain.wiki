@@ -1,4 +1,4 @@
-Welcome to the vis-brain wiki!
+Welcome to the vis-brain!
 
 This is a framework to construct, adjust and start all neurophysiological models in similar way. The strong feature of the program is this is not typical for a certain cellular or network model. Any models or their combinations are available for usage. All advantages for this framework is mentioned below.
 
