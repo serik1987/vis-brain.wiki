@@ -8,20 +8,20 @@ and you will sure that this is a great idea to use exactly our software.
 1. NEURON.
 + Very strong for cellular and subcellular models
 + Supports multi-processing computation
-+ Parameter prototypes
+- Prototypes are not supported
 - No scaleability
 - Hybrid models (HH + non-HH) are created with very high complexity
 - Enormously hard custom inter-processing communication
-? uneffective and useless GUI
+? GUI is present but doesn't allow to induce all parameters
 
 2. NEST.
 + Very strong for network apiking models (i.e., IF)
 + Supports multi-processing computation
-- Model prototypes are absent
+- Prototypes are not supported
 ? Scaleability is under the question
 - Hybrid models (IF + non-IF) are created with moderate complexity (OOP is not supported)
 - Hard custom inter-processing communication
-? No any GUI
+- No GUI
 
 3. Brain (by A.V.Chizhov)
 + Very strong for CBRD models, the only application that supports such models
@@ -32,11 +32,24 @@ and you will sure that this is a great idea to use exactly our software.
 - No any multi-processing
 + Simple and highly functional GUI
 
-4. vis-brain
+4. Custom-made MATLAB application
+? Usable for any model but the simulation speed is enormously slow
+Also, the application eats enormously high amount of memory, so
+the risk of getting "Memory Error" is high
+? Support of multi-processing communication is very restricted
+- No model prototypes and the model parameter system
+- No scalability due to memory and CPU restrictions
+? Hybrid models consisting from simple ones are available, useless for
+complex and detailed biophysical models
+? Restricted custom multi-processing
+? User interface is supported but its presence depends on a certain
+application
+
+5. vis-brain
 + Very strong for CBRD models, but other models were also supported
 + Supports multi-processing communication
 + Model prototypes are key feature of the model
 + Highly scalable
 + Hybrid models (GLM + CBRD) is a key feature of this application
 + Allows custom multi-processing (Use: Application::getCommunicator(), Application::lock, Application::unlock)
-? GUi WEB application can be attached and is under constructionb
+? GUI WEB application can be attached and is under construction
