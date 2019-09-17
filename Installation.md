@@ -1,0 +1,9 @@
+In this section overview of different installation stages were written
+
+Installation of the operating system
+Installation of g++
+Installation of python 2.7
+Inslallation of MPICH
+Installation of V8
+Installation of the Web server
+Installation of vis-brain
