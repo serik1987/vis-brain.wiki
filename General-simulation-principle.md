@@ -1,2 +1,60 @@
-![General simulation principle](https://drive.google.com/file/d/1MQxbKp9wIGm444xvgdRCD6tcjB_FttVg/view?usp=sharing)
+_Required skills for understanding: none_
 
+The general principle of how the simulation works is depicted on the figure below. Please, open the figure in new window if this is not clear how to use it
+
+![General simulation principle](https://github.com/serik1987/vis-brain/blob/master/general-configuration.png)
+
+# Client/server architecture
+
+The program simulation GUI is based on client/server architecture. This means that all PCs in your lab are divided into clients and servers. The client computer are used for small computations and the result representation including:
+* reading/writing scientific papers;
+* sometimes, low-level processing of experimental data;
+* high-level processing of experimental and simulation data;
+* plotting and saving graphs;
+* creating and printing posters and presentation.
+
+Simulation is a longtime process that is usually done in background mode, i.e., in the same time when you do activities mentioned above. Also, the simulation process doesn't stop or interrupt when you reload or shutdown your own PC. In order to solve both problems all network simulations shall be performed on another PCs which is called "servers". The servers are controlled remotedly from your own PC and, under certain priviledges, from your home or from a friedly lab. Nobody usually works on server, so keyboard, mouse or screen is not required for the server to work properly.
+
+This is possible when the same PC is used both as server and as client. Such a way is called **standalone usage**. However
+
+## Primary server and secondary server
+When the simulation speed for the single server is not enough you can put another server in addition to the existent one. Both servers will share your computation task and will solve it in parallel which increase its speed. For the sake of security the secondary server is controlled by the primary server, not by your client computer. This is because the primary but not secondary server is responsible for authentication and for authorization.
+
+Please, bear in mind how both servers shall be connected to. Primary server is the only server that shall be connected to your institution network. Also, another network called "brain simulation network" shall be built from all servers in your lab. This can be achievable by two methods:
+
+1. You can attach two Ethernet cards to your primary server. The first is for connecting to the institution network and the second one is is for connecting to the switch which in turn will be connected to all secondary simulation computers. In this case please, don't forget to prohibit IP forwarding.
+
+2. If your institution computers are interconnected to each other by means of hardware firewall you can adjust or ask to adjust the firewall properly.
+
+## Personal advices on how to choose the Server
+
+1) Processor: Intel Xeon. This is more suitable for floating point operations.
+2) Operating memory: 32 GB minimum
+3) Hard disk drive: 1TB if you don't want to save your experimental data on the server (old school method). > 10 TB if you do want this.
+4) In addition the server shall be supported by the external hard disk drive. Copy all the data from the main HDD to your external HDD every weak to prevent information loss. Don't store your external HDD in the same room your server located to prevent the data loss e.g. due to fire.
+5) Two ethernet on primary server and one ethernet on the secondary one. Use Gigabit ethernet.
+6) Because the server doesn't use scree video adapter is optional but can be required by the motherboard. Please, bear in mind that Intel Xeon processors don't have graphical kernel.
+
+## Physical and logical kernel.
+
+If you read that your processor has 4 kernels and 8 threads this means that 4 kernels are physical and another 4 ones are logical. **Physical kernels** are put into your processor by the manufacturer. **Logical kernels** are created virtually by the operating system. Physically a single physical kernel will execute two jobs: the first one was sent to itself and the second one was sent to some logical kernel. However, in this case each of these jobs will be performed with slower speed. The overall speed can be either increased or decreased.
+
+# How it works
+## Application start
+Application can be started in three ways
+### Standalone start
+In standalone start, the application will be launched on the same PC you currently work on. For standalone start, you usually open your terminal window, put the program name together with its command line options and press Enter. Then, the simulation starts.
+The vis-brain is not sensitive to the HUP signal. Simply speaking, when you close your terminal window the application will not interrupt the job. The only way to stop the simulation processes is to use the  [kill](https://www.opennet.ru/man.shtml?topic=kill&category=1&russian=0) command together with [top](https://ru.wikipedia.org/wiki/Top).
+
+### Remote start using SSH
+May be inavailable from your smartphone.
+In remote start, the user usually runs the SSH client by double-clicking on its icon. It usually looks like this
+
+![PuTTY icon](https://cdn.pixabay.com/photo/2018/09/15/04/31/putty-3678638_960_720.png)
+
+The SSH client connects to SSH server from primary server for the remote control. You will see a window looks like you Linux terminal. The following actions are the same as for standalone start: you put the program name and all its command line options. In any way you put your commands to the SSH client, the SSH client transmits them to SSH server. The SSH server runs them on your operating system which in turn 
+
+### Start using HTTP protocol
+In two previous methods the GUI interface is not available, so Linux skills and Javascript skills are required to use these methods. If you are not experienced in any of these technologies you need to use GUI interface for correct start of the simulation process. The only way to use the GUI interface is to start using HTTP protocol.
+
+The start via HTTP is sometimes available (see Installation section for details) from standalone
