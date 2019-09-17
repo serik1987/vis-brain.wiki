@@ -15,7 +15,7 @@ The program simulation GUI is based on client/server architecture. This means th
 
 Simulation is a longtime process that is usually done in background mode, i.e., in the same time when you do activities mentioned above. Also, the simulation process doesn't stop or interrupt when you reload or shutdown your own PC. In order to solve both problems all network simulations shall be performed on another PCs which is called "servers". The servers are controlled remotedly from your own PC and, under certain priviledges, from your home or from a friedly lab. Nobody usually works on server, so keyboard, mouse or screen is not required for the server to work properly.
 
-This is possible when the same PC is used both as server and as client. Such a way is called **standalone usage**. However
+This is possible when the same PC is used both as server and as client. Such a way is called **standalone usage**. Another mode called **remote mode** implies that you don't work on the same PC as simulation starts and shall connect to the primary server by your institution network.
 
 ## Primary server and secondary server
 When the simulation speed for the single server is not enough you can put another server in addition to the existent one. Both servers will share your computation task and will solve it in parallel which increase its speed. For the sake of security the secondary server is controlled by the primary server, not by your client computer. This is because the primary but not secondary server is responsible for authentication and for authorization.
@@ -57,4 +57,37 @@ The SSH client connects to SSH server from primary server for the remote control
 ### Start using HTTP protocol
 In two previous methods the GUI interface is not available, so Linux skills and Javascript skills are required to use these methods. If you are not experienced in any of these technologies you need to use GUI interface for correct start of the simulation process. The only way to use the GUI interface is to start using HTTP protocol.
 
-The start via HTTP is sometimes available (see Installation section for details) from standalone
+You can start GUI both in standalone or remote mode. In both ways you open your Web browser (HTTP client on the scheme). In the standalone mode you write the following code:
+
+`http://localhost`
+
+In remote mode you need to know IP address of the primary server within the Institution network. Ask your institute administration for it. This is important for the primary server to have static IP address within your Institution network. IP for the primary server is needed in order to create and enter the following line in the address field in your Web browser:
+
+`http://XXX.XXX.XXX.XXX`
+
+Substitute IP of your primary server within the institution network.
+
+After you press Enter your HTTP client will connect to the HTTP server on the primary server and the graphical interface will be downloaded into your PC and started. You can use your GUI in order to adjust all necessary parameters. After adjustment will be completed press SIMULATE button.
+
+During the simalation, the Web browser will transmit simulation parameters to the HTTP server. Then, HTTP server put them as command line options, create necessary command from the command line options and pass it to the operating system. The operating system will start vis-brain on the primary server.
+
+## What is next?
+### Reading simulation options
+There are two formats where all simulation options will be saved.
+
+1. Simulation options are saved as custom JS code. During their loading, the JS code loads to the V8 engine which reads the code, extracts the information about model configuration to it and passes such an information into vis-brain application.
+2. JSON format. Options in JSON format are created by the HTTP client (Web browser) when you press the Simulate button. Then, these options were put into the request body and the request sends to the primary server. The HTTP server on the primary server takes the options from the request body and put them as the command options. Then, vis-brain reads the JSON line and puts then into V8 engine to parse. V8 extracts simulation options from the V8 text and puts them into vis-brain. vis-brain adjusts the neural network according to the data.
+
+Hence, the program requires the V8 engine that shall be pre-installed.
+
+### Creating child processes
+vis-brain usually starts as a standalone process that can engage one kernel only. In order to engage all kernels the vis-brain starts another application called MPI. After such a start the vis-brain finishes the job and quites. However, MPI starts several instances of vis-brain depending on how much kernels your CPU has. Then, during the simulation process, each instance of vis-brain will perform a certain part of the simulation job while MPI will distribute the whole job among the processes and perform their intercommunication.
+
+When the secondary server is engaged the MPI calls the SSH client on the primary server that in turn connects to the SSH server on the secondary server. The SSH server in turn starts the MPI on the secondary server and the connection between MPI on the primary server and MPI on the secondary server is established. All information transmission between vis-brain instances started on different computers will be provided by such a connection.
+
+### Loading experimental data to fit
+Experimental data are located on shared folder within on some of the servers. This is important for folder to be shared, that is to be available for any server. Also, the folder shall have the same path on all servers.
+vis-brain reads the data from such a shared folder.
+
+### Saving the simulation protocol and log files
+In order to save the simulation results another empty folder shall be created for your project. The folder shall be shared for all secondary servers and must have the same absolue path on all servers. All vis-brain instances will write to this folder semi-simultaneously.
