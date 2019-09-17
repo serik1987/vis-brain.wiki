@@ -4,6 +4,8 @@ In this section overview of different installation stages were written
 
 [Installation of the operating system](https://github.com/serik1987/vis-brain/wiki/Installation-of-the-operating-system)
 
+Administration of the operating system
+
 Installation of g++
 
 Installation of python 2.7
