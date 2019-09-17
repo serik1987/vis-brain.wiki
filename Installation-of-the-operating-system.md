@@ -1,0 +1,54 @@
+_Required skills: BIOS Setup. See Instruction on your motherboard to achieve these skills_
+
+# Which operating system shall be installed on your Web server?
+
+Any POSIX compatible operating system can be used for your simulation process. You can check whether your operating system of POSIX compatible using [the following list](https://en.wikipedia.org/wiki/POSIX#POSIX-oriented_operating_systems).
+
+## Installation of simulation environment under Windows
+
+We are sorry but Windows is not POSIX compatible which means that the vis-brain will not be launched under Windows. The main problem is the vis-brain may interact with the hardware through the operating system. It talks to the operating system using a special language described by POSIX standards. If the operating system is not POSIX compatible it can't understand everything the program tells to it and can't perform any vis-brain's request. The vis-brain will fail to work.
+
+If Windows is installed on your primary or secondary server we recommend to completely remove it from the server. Such a remove will clear all programs installed under Windows as well as all data stored on the same logical disk as Windows installed.
+
+If you need to work under Windows and simulate you can't work in standalone mode. This means that the simulation will be provided on some computer while you will work on another one.
+
+
+## Linux Ubuntu Desktop: for standalone simulations
+If you intend to work on the same PC as the simulation starts Linux Ubuntu Desktop is your option. This is very comfortable but:
+* It requires 3 GB operating memory for the graphic environment. Hence, the resources were spent not rationally;
+* Simultaneous working and simulation will slow the simulation process. Even in the absence of such a working the graphic shell will also slow the simulation process.
+* Linux Ubuntu Desktop have no pre-installed network tools. When working under this operating system you must install network tools separatedly. Use Google to look for information about it.
+
+Hence, we don't recommend to install Linux Ubuntu desktop and perform remote simulations
+
+## Linux Ubuntu Server: for remote simulations
+Linux Ubuntu Server requires just 256 MiB of operating memory and 1.5 GiB hardware. It doesn't slows the simulation process. However it doesn't have pre-installed graphic enviromnent which means the following:
+* you can't use GUI interface via HTTP protocol when working in standalone mode. In remote mode GUI is OK but in standalone mode GUI is impossible;
+* usage of another simulation programs will be restricted:
+
+NEURON: with `-nogui` option only
+
+NEST: no restrictions
+
+Brain (by A.V.Chizhov): no chances to start
+
+Custom-made MATLAB application: no chances to install MATLAB;
+* you can't work and simulate simultaneously
+* to work or administrate the Server you need your Linux skills
+
+Our recommendation is to install Linux Ubuntu Server and don't simulate in standalone mode.
+
+# Installation process
+## Downloading and creating boot disk
+
+To download the Linux Ubuntu Server please, go to [the following link](https://ubuntu.ru/get). Download an image of the Linux installation disk. Download the newest version. Please, don't download and install 32-bit OS since it will not allow you to use more than 4 GiB of operating memory.
+
+When an image is uploading prepare an empty 8-16 GiB flash card, download and install the program for writing ISO images into flash (we recommend [PowerISO](https://www.poweriso.com/) for this reason. Use PowerISO to create bootable flash drive.
+
+On the next stage you will say your Windows goodbye, so backup all important data stored on windows root disk (including My Documents, Desktop) since they will be lost during Linux installation.
+
+## First installation steps
+
+1. Reboot your PC.
+2. Enter your BIOS setup and adjust boot from the flash card first and boot from your hard disk drive second.
+3. Wait until your Linux Ubuntu Server Installation will load. Choose Installation option in the menu.
