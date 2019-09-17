@@ -1,4 +1,4 @@
-# Welcome to the vis-brain wiki!
+Welcome to the vis-brain wiki!
 
 This is a manual on how to simulate the data effectively.
 
