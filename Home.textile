@@ -1,9 +1,8 @@
 Welcome to the vis-brain wiki!
 
-This is a manual on how to simulate the data effectively.
+This is a framework to construct, adjust and start all neurophysiological models in similar way. The strong feature of the program is this is not typical for a certain cellular or network model. Any models or their combinations are available for usage. All advantages for this framework is mentioned below.
 
-On this page we will compare our software with the other different simulation softwares
-and you will sure that this is a great idea to use exactly our software.
+The framework is highly embeddable. One may write custom units for the application.
 
 1. NEURON.
 + Very strong for cellular and subcellular models
@@ -13,6 +12,8 @@ and you will sure that this is a great idea to use exactly our software.
 - Hybrid models (HH + non-HH) are created with very high complexity
 - Enormously hard custom inter-processing communication
 ? GUI is present but doesn't allow to induce all parameters
+- Fitting to the native experimental data is not allowed
++ Possible to install custom units
 
 2. NEST.
 + Very strong for network apiking models (i.e., IF)
@@ -22,6 +23,8 @@ and you will sure that this is a great idea to use exactly our software.
 - Hybrid models (IF + non-IF) are created with moderate complexity (OOP is not supported)
 - Hard custom inter-processing communication
 - No GUI
+? Fitting to the native experimental data is restricted
++ Possible to install custom units
 
 3. Brain (by A.V.Chizhov)
 + Very strong for CBRD models, the only application that supports such models
@@ -31,6 +34,8 @@ and you will sure that this is a great idea to use exactly our software.
 - Hybrid models are not supported
 - No any multi-processing
 + Simple and highly functional GUI
+- Fitting to the native experimental data is not allowed
+- Custom units are uninstallable
 
 4. Custom-made MATLAB application
 ? Usable for any model but the simulation speed is enormously slow
@@ -44,6 +49,9 @@ complex and detailed biophysical models
 ? Restricted custom multi-processing
 ? User interface is supported but its presence depends on a certain
 application
+? Fitting to the native experimental data may be possible depending no a
+certain application
+- Custom units are uninstallable
 
 5. vis-brain
 + Very strong for CBRD models, but other models were also supported
@@ -52,4 +60,6 @@ application
 + Highly scalable
 + Hybrid models (GLM + CBRD) is a key feature of this application
 + Allows custom multi-processing (Use: Application::getCommunicator(), Application::lock, Application::unlock)
-? GUI WEB application can be attached and is under construction
+? GUI WEB application can be attached and is under construction and will be available in 2021.
+? Fitting to the native experimental data is under construction and will be available in 2020.
++ Possible to install custom units
