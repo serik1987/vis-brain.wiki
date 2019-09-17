@@ -1,5 +1,15 @@
 _Required skills: BIOS Setup. See Instruction on your motherboard to achieve these skills_
 
+
+_Please, repeat this stage for each server you have_
+
+
+_This installation stage is described for standalone mode, so provide a temporary connection of keyboard, mouse and screen for such purpose_
+
+
+_DHCP is preferrable for the stage_
+
+
 # Which operating system shall be installed on your Web server?
 
 Any POSIX compatible operating system can be used for your simulation process. You can check whether your operating system of POSIX compatible using [the following list](https://en.wikipedia.org/wiki/POSIX#POSIX-oriented_operating_systems).
@@ -51,4 +61,6 @@ On the next stage you will say your Windows goodbye, so backup all important dat
 
 1. Reboot your PC.
 2. Enter your BIOS setup and adjust boot from the flash card first and boot from your hard disk drive second.
-3. Wait until your Linux Ubuntu Server Installation will load. Choose Installation option in the menu.
+3. Wait until your Linux Ubuntu Server Installation will load. Choose the Installation option in the menu.
+
+[Previous](https://github.com/serik1987/vis-brain/wiki/Hardware-installation) 
