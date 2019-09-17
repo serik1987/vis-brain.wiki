@@ -3,7 +3,7 @@
 This is a framework to construct, adjust and start all neurophysiological models in similar way. The strong feature of the program is this is not typical for a certain cellular or network model. Any models or their combinations are available for usage.
 
 ## Why vis-brain?
-* vis-brain has unrestricted unlimited applicability. Any neural network model can be embedded into the vis-brain. The program supports GLM models, support for CBRD will be added in 2020, support for the other types of the models will be available later. If the single cell model is absent in the set of the standard models it can be added by writing custom simulation software;
+* vis-brain has unrestricted unlimited applicability. Any neural network model can be embedded into the vis-brain. The program supports GLM models, support for CBRD will be added in 2020, support for the other types of the models will be available later. If the single cell model is absent in the set of the standard models it can be added by writing custom vis-brain units or downloading them;
 * support for parallel computation;
 * support for model prototypes that facilitates the program adjustment and use the previous simulation results;
 * highly scalable. Uncrease in number of cells/layer will not lead to slow in the program job in geometric progression;
