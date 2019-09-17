@@ -63,4 +63,4 @@ On the next stage you will say your Windows goodbye, so backup all important dat
 2. Enter your BIOS setup and adjust boot from the flash card first and boot from your hard disk drive second.
 3. Wait until your Linux Ubuntu Server Installation will load. Choose the Installation option in the menu.
 
-[Previous](https://github.com/serik1987/vis-brain/wiki/Hardware-installation) 
+[Previous](https://github.com/serik1987/vis-brain/wiki/Hardware-installation) [Content](https://github.com/serik1987/vis-brain/wiki/Installation)
