@@ -68,3 +68,8 @@ certain application
 ? Fitting to the native experimental data is under construction and will be available in 2020.
 + Possible to install custom units
 - will not be ready to use by the end of 2019.
+
+**Basic requirements**: in order to use this application at least one of your lab/institution members shall be experienced in the following technologies:
+* Linux
+* GitHub
+* Javascript
