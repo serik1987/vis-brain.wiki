@@ -2,7 +2,7 @@ In this section overview of different installation stages were written
 
 [Hardware installation](https://github.com/serik1987/vis-brain/wiki/Hardware-installation)
 
-Installation of the operating system
+[Instation of the operating system](https://github.com/serik1987/vis-brain/wiki/Installation-of-the-operating-system)
 
 Installation of g++
 
