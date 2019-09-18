@@ -61,6 +61,7 @@ let lgn_on = {
 ```
 
 Create models from the prototypes
+
 `let lgn_off = Object.create(lgn_on)`
 
 Assign set of model properties:
@@ -77,7 +78,7 @@ sigma_surround = 1.0;
 
 Method 2.
 ```
-Objest.assign(lgn_on.spatial_filter, {
+Object.assign(lgn_on.spatial_filter, {
 E0: 10,
 K: 0.5,
 sigma_surround: 1.0
