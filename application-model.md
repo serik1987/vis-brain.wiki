@@ -13,4 +13,6 @@ the model contains general simulation parameters among which are the following o
 
 `process_number` total number of all processes, The program will restart until actual number of all processes will not be equal to the desired one taken from this parameter (integer parameter)
 
+`output_folder_prefix` prefix for the folder that contains input experimental data, log files and the output data. The general folder name will have the following format: folder-prefix_NNN_20190915 where NNN is some number (000 if the folder doesn't exist)
+
 `log` child object corresponding to the logging system and where the log shall be written
