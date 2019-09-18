@@ -59,7 +59,13 @@ The brain will not work properly when this is sensorily isolated. The `brain` mo
 
 # Where simulation parameters were saved?
 
-The simulation parameters were written in Javascript and were saved in special JS files (files with `.js` extension). These JS files can be created or changed manually if you have initial Javascript skills. Despite this option, there is also a possibility to use GUI tools for interactive create and edit for JS files. The option will be available later.
+The simulation parameters were written in Javascript and were saved in special JS files (files with `.js` extension). These JS files can be created or changed manually if you have initial Javascript skills. To edit these files in Linux Ubuntu one can use GNU Nano editor:
+
+```
+nano my-file.js
+```
+
+Despite this option, there is also a possibility to use GUI tools for interactive create and edit for JS files. The option will be available later.
 
 There are several types of models distinguished by where they are saved.
 
