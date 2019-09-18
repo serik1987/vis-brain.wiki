@@ -1,6 +1,6 @@
-_Understanding this article requires initial Javascript skills_
+_Understanding this article requires initial Javascript skills. You can easily achieve them following [this tutorial](https://www.codecademy.com/learn/introduction-to-javascript)_
 
-Every vis-brain model is define as Javascript object. Parameters of the model are defined as properties of this object. For example, standard model of the LGN ON layer can be defined in the following way:
+Every vis-brain model is defined as Javascript object. Parameters of the model are defined as properties of this object. For example, standard model of the LGN ON layer can be defined in the following way:
 
 ```
 let lgn_on = {
@@ -43,6 +43,8 @@ You can see a model that contains a lot of properties. The properties can have:
 * Boolean properties (`stimulus_acceptable`)
 * Array properties
 * Object properties (`output`, `saturation`, `temporal filter` etc.). Object properties can be used for defining the parent-child paradigm.
+
+When assigning values to the model properties please, bear in mind that although Javascript allows to assign e.g., string values to the integer property, vis-brain expects that String property will have string value. If such expectation doesn't meet vis-brain fails.
 
 Using Javascript you can realize the following operations on models.
 
