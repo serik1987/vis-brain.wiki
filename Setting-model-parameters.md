@@ -2,4 +2,4 @@
 
 Setting model parameters in console mode
 
-Setting model parameters in GUI mode
+[Setting model parameters in GUI mode](https://github.com/serik1987/vis-brain/wiki/Creating-custom-models-in-GUI)
