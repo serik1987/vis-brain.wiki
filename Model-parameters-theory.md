@@ -8,7 +8,7 @@ Each model has its own name. The name of the model is an arbitrary sequence of l
 
 # Model prototypes
 
-All models in vis-brain can be separated into **standard models** and **custom models**. The standard model is embedded into vis-brain or vis-brain unit. In order to start the standard model you do nothing: just launch the application and it will simulate the model. However, if you want simulate your custom model you need to load some another network model, duplicate it and change the duplicated model (such changes include adding/removing network layers, changing parameters, setting another **child models** etc.). Such method of creating a model is called **model prototyping**. The another model is called in this case **the model prototype**.
+All models in vis-brain can be separated into **standard models** and **custom models**. The standard model is embedded into vis-brain or vis-brain unit. In order to start the standard model you do nothing: just launch the application and it will simulate the model. However, if you want simulate your custom model you need to load some another network model, make its exact copy (such changes include adding/removing network layers, changing parameters, setting another **child models** etc.) and change parameters of the model copy. Such a process is called **model prototyping**. The model used as a base for creation your custom model is called the **model prototype**. Both standard and custom models can be used as model prototypes but the standard model has no prototype.
 
 In order to clarify the concept of the model prototypes let's give the following examples.
 
