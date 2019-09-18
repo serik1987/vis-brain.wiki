@@ -1,5 +1,11 @@
 _This section doesn't require any additional skills_
 
+# Model names
+
+In vis-brain you can adjust simulation parameters for a certain model. You can't adjust parameters to simulate without specifying the model which parameters shall be adjusted.
+
+Each model has its own name. The name of the model is an arbitrary sequence of latin letters and digits starting from the latin letter. Example of model names: `chan_Kd`, `l23_pyr`, `l4_int`, `lgn_on` etc.
+
 # Model prototypes
 
 All models in vis-brain can be separated into **standard models** and **custom models**. The standard model is embedded into vis-brain or vis-brain unit. In order to start the standard model you do nothing: just launch the application and it will simulate the model. However, if you want simulate your custom model you need to load some another network model, duplicate it and change the duplicated model (such changes include adding/removing network layers, changing parameters, setting another **child models** etc.). Such method of creating a model is called **model prototyping**. The another model is called in this case **the model prototype**.
@@ -33,7 +39,7 @@ The same is truth for **synaptic models**.
 
 Some **layer model** is a child model for V1 model.
 
-All models of neural networks and their constituents shall be child models for the `brain` model. If the `brain` model is absent in you model parameters
+All models of neural networks and their constituents shall be child models for the `brain` model. If the `brain` model is absent or you don't define this the simulation process will be failed.
 
 The concept of **parent model** is analogical:
 
@@ -55,7 +61,7 @@ The brain will not work properly when this is sensorily isolated. The `brain` mo
 
 `job` model contains how the simulation experiment will be run and how the model parameters will be changed during the simulation start
 
-`world` model is parent to the `application`, `stimulus`, `analysis` and `job` models.
+`world` model is parent to the `application`, `stimulus`, `analysis` and `job` models. You shall define the `world` model for simulation to be completed. Failure to do this will fail the simulation process. Also, only `world` model and all its child models will be simulated, the other models will be ignored.
 
 # Where simulation parameters were saved?
 
