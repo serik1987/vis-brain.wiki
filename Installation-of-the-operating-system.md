@@ -51,7 +51,7 @@ Our recommendation is to install Linux Ubuntu Server and don't simulate in stand
 # Installation process
 ## Downloading and creating boot disk
 
-To download the Linux Ubuntu Server please, go to [the following link](https://ubuntu.ru/get). Download an image of the Linux installation disk. Download the newest version. Please, don't download and install 32-bit OS since it will not allow you to use more than 4 GiB of operating memory.
+First of all download the latest version of Linux Ubuntu using th [following this link](https://ubuntu.ru/get). Download an image of the Linux installation disk. Download the newest version. Please, don't download and install 32-bit OS since it will not allow you to use more than 4 GiB of operating memory.
 
 When an image is uploading prepare an empty 8-16 GiB flash card, download and install the program for writing ISO images into flash (we recommend [PowerISO](https://www.poweriso.com/) for this reason. Use PowerISO to create bootable flash drive.
 
