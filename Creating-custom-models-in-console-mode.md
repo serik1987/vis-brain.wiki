@@ -86,4 +86,4 @@ sigma_surround: 1.0
 
 The detailed parameter description is given in the on the last section.
 
-[Previous](https://github.com/serik1987/vis-brain/wiki/Model-parameters-theory)
+[Previous](https://github.com/serik1987/vis-brain/wiki/Model-parameters-theory) [Next](https://github.com/serik1987/vis-brain/wiki/Creating-custom-models-in-GUI)
