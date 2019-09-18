@@ -88,3 +88,5 @@ The models with the same names overwrite each other. The overwriting rules are t
 * Current models always overwrite project models
 * Command line models always overwrite current models
 * Models passed through JSON always erases all other models even though they don't overwrite them directly.
+
+[Next](https://github.com/serik1987/vis-brain/wiki/Creating-custom-models-in-console-mode)
