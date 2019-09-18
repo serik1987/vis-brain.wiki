@@ -8,7 +8,7 @@ In order to clarify the concept of the model prototypes let's give the following
 
 **Example 1** V1 ring model
 
-The newest model V1 ring rate model is given [here](https://link.springer.com/article/10.1134%2FS0006350918030119). When the model was constructed a simple V1 ring model given in [Ben-Yishai model](https://www.ncbi.nlm.nih.gov/pubmed/7731993). The ring model is taken from the rate model of the uniform population. In this case, uniform rate model is a prototype for Ben-Yishai model and the Ben-Yishai model is a prototype for the newest model.
+The newest model V1 ring rate model is given [here](https://link.springer.com/article/10.1134%2FS0006350918030119). The model was constructed by small changes in profile of horizontal connections in another model presented in [Ben-Yishai paper](https://www.ncbi.nlm.nih.gov/pubmed/7731993). The ring model is taken from the rate model of the uniform population. In this case, uniform rate model is a prototype for Ben-Yishai model and the Ben-Yishai model is a prototype for the newest model.
 
 **Example 2** V1 Conductance-based refractory density (CBRD) model
 
