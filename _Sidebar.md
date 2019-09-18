@@ -7,3 +7,5 @@
 [Setting model parameters](https://github.com/serik1987/vis-brain/wiki/Setting-model-parameters)
 
 [Simulation start](https://github.com/serik1987/vis-brain/wiki/Simulation-start)
+
+[Manual on simulation parameters](https://github.com/serik1987/vis-brain/wiki/List-of-all-available-models)
