@@ -1,4 +1,4 @@
-[Theory of model parameters](https://github.com/serik1987/vis-brain/wiki/Creating-custom-models-in-GUI)
+[Theory of model parameters](https://github.com/serik1987/vis-brain/wiki/Model-parameters-theory)
 
 [Setting model parameters in console mode](https://github.com/serik1987/vis-brain/wiki/Creating-custom-models-in-console-mode)
 
