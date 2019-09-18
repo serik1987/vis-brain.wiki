@@ -83,3 +83,5 @@ sigma_surround: 1.0
 ```
 
 The detailed parameter description is given in the on the last section.
+
+[Previous](https://github.com/serik1987/vis-brain/wiki/Model-parameters-theory)
