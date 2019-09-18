@@ -12,7 +12,7 @@ _DHCP is preferrable for the stage_
 
 # Which operating system shall be installed on your Web server?
 
-Any POSIX compatible operating system can be used for your simulation process. You can check whether your operating system of POSIX compatible using [the following list](https://en.wikipedia.org/wiki/POSIX#POSIX-oriented_operating_systems).
+Any POSIX compatible operating system can be used for your simulation process. You can check whether your operating system is POSIX compatible using [the following list](https://en.wikipedia.org/wiki/POSIX#POSIX-oriented_operating_systems).
 
 ## Installation of simulation environment under Windows
 
