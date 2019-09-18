@@ -8,7 +8,7 @@ So, let's start...
 This is a standard model. When you start your application only this model and all its children will be simulated.
 Absence of this model will fail the simulation process. The model can be overwritten by adjusting the following properties:
 
-`application` child model that contains general simulation parameters (number of processes to start, integration steps etc.)
+`application` child model that contains general simulation parameters (number of processes to start, integration steps etc.). [Click for details](https://github.com/serik1987/vis-brain/wiki/application-model)
 
 `brain` child model describing configuration of the simulated network and properties of its units
 
