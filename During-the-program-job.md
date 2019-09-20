@@ -8,3 +8,4 @@ Magenta messages: error that fails certain test for the model. The program perfo
 Red messages: fatal error which makes the following program execution impossible.
 
 [Previous](https://github.com/serik1987/vis-brain/wiki/Simulation-start)
+[Content](https://github.com/serik1987/vis-brain/wiki/Running-the-program)
