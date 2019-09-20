@@ -6,3 +6,5 @@ Green messages: notifies that all previous simulation stages were successfully c
 Yellow messages: messages of a great importance. You shall pay attention on them because the model will be simulated with parameters much different from those you entered.
 Magenta messages: error that fails certain test for the model. The program performs another tests now. However some simulation results will be inavailable due to such simulation failure.
 Red messages: fatal error which makes the following program execution impossible.
+
+[Previous](https://github.com/serik1987/vis-brain/wiki/Simulation-start)
