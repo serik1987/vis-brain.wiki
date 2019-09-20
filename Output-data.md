@@ -30,3 +30,4 @@ where `N` is number of simulation stages already completed, `M` is total number 
 
 `failed.log` the file is created only when the program is abnormally terminated due to the fatal error. It contains the short description of the error.
 
+[Content](https://github.com/serik1987/vis-brain/wiki/Running-the-program)
