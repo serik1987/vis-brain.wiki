@@ -53,3 +53,5 @@ HTTP client provides the way to interactive parameters change and sends the HTTP
 vis-brain --update json-data-to-update
 ```
 ``` 
+
+[Next](https://github.com/serik1987/vis-brain/wiki/During-the-program-job)
