@@ -43,7 +43,9 @@ When the user load the web page or updates the model parameters, HTTP server lau
 vis-brain --gui
 ```
 
-In this case vis-brain doesn't start the simulation process but execute JS code in standard, user, project, current and command-line models. The resultant parameter set is represented as JSON object and directs to the standard output stream (all other messages are directed to the error stream). The following for the the HTTP server is to read the data from the output stream and sent it to the HTTP client.
+In this case vis-brain doesn't start the simulation process but execute JS code in standard, user, project, current and command-line models. The resultant parameter set is represented as JSON object. The application will print it to the standard output stream (all other messages are directed to the error stream). Such a stream may read this stream and send it to the HTTP client. For instance, in PHP the following line will do this:
+
+`print shell_exec("vis-brain --gui")`
 
 HTTP client provides the way to interactive parameters change and sends the HTTP server another JSON data. These data shall be put by the HTTP server to the command line in the following way:
 
