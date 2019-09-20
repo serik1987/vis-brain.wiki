@@ -13,6 +13,9 @@ where:
 `date` - the date of the simulation start. The date has the following format: `YYYYMMDD` where `YYYY` is year, `MM` is month and `DD` is a day of month
 
 Description of all files created in the folder will be given below
+
+# Files containing information about the program status
+
 `debug.log` in alpha version of the program it prints some service information for the program developers. In beta and final versions the file is absent
 
 `simulation.log` current status of the simulation process. The only important line for this file is the last line. When the simulation is still in progress the line has the following format:
