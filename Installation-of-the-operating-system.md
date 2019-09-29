@@ -1,4 +1,4 @@
-_Required skills: BIOS Setup. See Instruction on your motherboard to achieve these skills_
+_Required skills: BIOS Setup, advanced user_
 
 
 _Please, repeat this stage for each server you have_
@@ -62,5 +62,13 @@ On the next stage you will say your Windows goodbye, so backup all important dat
 1. Reboot your PC.
 2. Enter your BIOS setup and adjust boot from the flash card first and boot from your hard disk drive second.
 3. Wait until your Linux Ubuntu Server Installation will load. Choose the Installation option in the menu.
+
+## The following installation steps
+
+They depend on the current version of your operating system. Probably you will be asked for:
+1. Choosing the language.
+2. Setting your network properties.
+3. Making partitions on your hard disk. At least, two partitions shall be made: one is for the operating system and another one is for SWAP.
+4. Try it!
 
 [Previous](https://github.com/serik1987/vis-brain/wiki/Hardware-installation) [Content](https://github.com/serik1987/vis-brain/wiki/Installation)
