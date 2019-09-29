@@ -7,9 +7,6 @@ _Please, repeat this stage for each server you have_
 _This installation stage is described for standalone mode, so provide a temporary connection of keyboard, mouse and screen for such purpose_
 
 
-_DHCP is preferrable for the stage_
-
-
 # Which operating system shall be installed on your Web server?
 
 Any POSIX compatible operating system can be used for your simulation process. You can check whether your operating system is POSIX compatible using [the following list](https://en.wikipedia.org/wiki/POSIX#POSIX-oriented_operating_systems).
